@@ -1,0 +1,2 @@
+Welcome to the esp32_mp3_player wiki!
+![61-lsE-Gc2L](https://user-images.githubusercontent.com/112551307/206835597-ed684a7d-0f6d-4091-817b-1c1b8a37788b.jpg)
